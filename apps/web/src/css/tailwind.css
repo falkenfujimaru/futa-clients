@@ -82,10 +82,10 @@
     width: 128px;
   }
   .theme_light img.new-logo-themed {
-    content: url("../images/logo.svg");
+    content: url("../images/logo.svg?v=futa");
   }
   .theme_dark img.new-logo-themed {
-    content: url("../images/logo-white.svg");
+    content: url("../images/logo-white.svg?v=futa");
   }
 
   #web-authn-frame {
