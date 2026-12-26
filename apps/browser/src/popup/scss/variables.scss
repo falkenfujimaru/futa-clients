@@ -4,39 +4,43 @@
 
 $dark-icon-themes: "theme_dark";
 
-$font-family-sans-serif: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
-$font-family-monospace: Menlo, Monaco, Consolas, "Courier New", monospace;
-$text-color: #000000;
-$border-color-dark: #ddd;
-$brand-primary: #175ddc;
-$brand-success: #017e45;
-$background-color: #f0f0f0;
-$button-color-primary: darken($brand-primary, 8%);
+$font-family-sans-serif:
+  "Space Grotesk", "Noto Sans JP", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+  "Segoe UI", sans-serif;
+$font-family-monospace:
+  "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+  "Courier New", monospace;
+$text-color: #0b0c12;
+$border-color-dark: #cbd0de;
+$brand-primary: #e60036;
+$brand-success: #198b43;
+$background-color: #f4f5f9;
+$button-color-primary: #cc0030;
 
 $themes: (
   light: (
     textColor: $text-color,
     borderColor: $border-color-dark,
     backgroundColor: $background-color,
-    inputBorderColor: darken($border-color-dark, 7%),
+    inputBorderColor: #cbd0de,
     inputBackgroundColor: #ffffff,
     buttonPrimaryColor: $button-color-primary,
     primaryColor: $brand-primary,
     successColor: $brand-success,
-    passwordNumberColor: #007fde,
-    passwordSpecialColor: #c40800,
+    passwordNumberColor: #007d9b,
+    passwordSpecialColor: #e60036,
   ),
   dark: (
-    textColor: #ffffff,
-    borderColor: #161c26,
-    backgroundColor: #161c26,
-    inputBorderColor: #4c525f,
-    inputBackgroundColor: #2f343d,
-    buttonPrimaryColor: #6f9df1,
-    primaryColor: #6f9df1,
-    successColor: #52e07c,
-    passwordNumberColor: #6f9df1,
-    passwordSpecialColor: #ff8d85,
+    textColor: #f4f5f9,
+    borderColor: #1c202e,
+    backgroundColor: #0b0c12,
+    inputBorderColor: #3d4354,
+    inputBackgroundColor: #1c202e,
+    buttonPrimaryColor: #f29b96,
+    primaryColor: #f29b96,
+    successColor: #6bd586,
+    passwordNumberColor: #7698fd,
+    passwordSpecialColor: #f17471,
   ),
 );
 

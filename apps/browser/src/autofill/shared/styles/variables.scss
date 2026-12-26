@@ -1,36 +1,40 @@
 ﻿$dark-icon-themes: "theme_dark";
 
-$font-family-sans-serif: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
-$font-family-source-code-pro: "Source Code Pro", monospace;
+$font-family-sans-serif:
+  "Space Grotesk", "Noto Sans JP", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+  "Segoe UI", sans-serif;
+$font-family-source-code-pro:
+  "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+  "Courier New", monospace;
 $font-size-base: 14px;
 
-$text-color-light: #212529;
-$muted-text-color-light: #6c747c;
+$text-color-light: #0b0c12;
+$muted-text-color-light: #5b6377;
 $background-color-light: #ffffff;
-$background-offset-color-light: #f0f0f0;
-$brand-primary-light: #175ddc;
-$password-special-color-light: #b80017;
-$password-number-color-light: #1452c1;
-$success-color-light: #017e45;
-$error-color-light: #c83522;
+$background-offset-color-light: #f4f5f9;
+$brand-primary-light: #e60036;
+$password-special-color-light: #cc0030;
+$password-number-color-light: #007d9b;
+$success-color-light: #198b43;
+$error-color-light: #b82d35;
 
-$text-color-dark: #ffffff;
-$muted-text-color-dark: #bac0ce;
-$background-color-dark: #2f343d;
-$background-offset-color-dark: darken(#2f343d, 2.75%);
-$border-color-dark: #ddd;
-$brand-primary-dark: #6f9df1;
-$password-special-color-dark: #ff8d85;
-$password-number-color-dark: #6f9df1;
-$success-color-dark: #8db89b;
-$error-color-dark: #ee9792;
+$text-color-dark: #f4f5f9;
+$muted-text-color-dark: #8c94a8;
+$background-color-dark: #1c202e;
+$background-offset-color-dark: #141724;
+$border-color-dark: #3d4354;
+$brand-primary-dark: #f29b96;
+$password-special-color-dark: #f17471;
+$password-number-color-dark: #7698fd;
+$success-color-dark: #6bd586;
+$error-color-dark: #f17471;
 
-$muted-blue: #5a6d91;
-$muted-grey: #bac0ce;
-$border-color: #ced4dc;
+$muted-blue: #7698fd;
+$muted-grey: #8c94a8;
+$border-color: #dfe2ec;
 
-$border-radius: 3px;
-$focus-outline-color: #1252a3;
+$border-radius: 6px;
+$focus-outline-color: #e60036;
 
 $themes: (
   light: (
@@ -40,8 +44,8 @@ $themes: (
     backgroundOffsetColor: $background-offset-color-light,
     primaryColor: $brand-primary-light,
     buttonPrimaryColor: $brand-primary-light,
-    textContrast: $background-color-light,
-    inputBorderColor: darken($border-color-dark, 2.75%),
+    textContrast: #ffffff,
+    inputBorderColor: #cbd0de,
     inputBackgroundColor: $background-color-light,
     borderColor: $border-color,
     focusOutlineColor: $focus-outline-color,
@@ -59,10 +63,10 @@ $themes: (
     buttonPrimaryColor: $brand-primary-dark,
     primaryColor: $brand-primary-dark,
     textContrast: $background-color-dark,
-    inputBorderColor: #4c525f,
+    inputBorderColor: #3d4354,
     inputBackgroundColor: $background-color-dark,
-    borderColor: #4c525f,
-    focusOutlineColor: lighten($focus-outline-color, 25%),
+    borderColor: #3d4354,
+    focusOutlineColor: #f29b96,
     successColor: $success-color-dark,
     errorColor: $error-color-dark,
     passkeysAuthenticating: $muted-grey,

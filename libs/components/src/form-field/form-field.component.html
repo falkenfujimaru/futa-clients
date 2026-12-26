@@ -1,6 +1,6 @@
 <div [class]="labelAndFieldContainerClasses">
   <label
-    class="tw-flex tw-items-center tw-gap-0.5 tw-text-sm/5 tw-font-medium tw-max-w-full"
+    class="tw-flex tw-items-center tw-gap-0.5 tw-text-sm/4 tw-font-medium tw-max-w-full"
     [attr.for]="input()?.labelForId()"
   >
     <ng-content select="bit-label"></ng-content>
@@ -18,12 +18,12 @@
         <div
           #prefixContainer
           [hidden]="!prefixHasChildren()"
-          class="tw-flex tw-items-center tw-border-e tw-border-border-base tw-px-3 tw-bg-bg-quaternary tw-rounded-s-[11px]"
+          class="tw-flex tw-items-center tw-border-e tw-border-border-base tw-px-2 tw-bg-bg-quaternary tw-rounded-s-[5px]"
         >
           <ng-content select="[bitPrefix]"></ng-content>
         </div>
         <div
-          class="tw-flex tw-w-full tw-items-center tw-pe-3 has-[[biticonbutton]:last-child]:tw-pe-1 has-[bit-select]:tw-pe-0 has-[select]:tw-pe-0 has-[bit-multi-select]:tw-pe-0 has-[textarea]:!tw-items-start has-[bit-file-name]:tw-min-w-0"
+          class="tw-flex tw-w-full tw-items-center tw-pe-2 has-[[biticonbutton]:last-child]:tw-pe-1 has-[bit-select]:tw-pe-0 has-[select]:tw-pe-0 has-[bit-multi-select]:tw-pe-0 has-[textarea]:!tw-items-start has-[bit-file-name]:tw-min-w-0"
         >
           <div [class]="contentContainerClasses" data-default-content>
             <ng-content></ng-content>

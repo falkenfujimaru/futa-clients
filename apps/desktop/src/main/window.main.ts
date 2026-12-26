@@ -677,9 +677,9 @@ export class WindowMain {
 
     switch (theme) {
       case "light":
-        return "#ededed";
+        return "#eaecf4";
       case "dark":
-        return "#15181e";
+        return "#06070e";
     }
   }
 

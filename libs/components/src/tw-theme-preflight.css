@@ -10,7 +10,17 @@
 
 @layer base {
   body {
-    @apply tw-text-base tw-text-main;
+    @apply tw-text-base tw-font-normal tw-text-main;
+  }
+
+  ::selection {
+    background-color: var(--v2-red-300);
+    color: var(--v2-grey-1100);
+  }
+
+  .theme_dark ::selection {
+    background-color: var(--v2-red-900);
+    color: var(--v2-grey-100);
   }
 
   h1 {
@@ -63,11 +73,11 @@
   }
 
   hr {
-    border-color: rgba(0, 0, 0, 0.1);
+    border-color: var(--v2-alpha-dark-10);
   }
 
   html.theme_dark hr {
-    border-color: #4c525f;
+    border-color: var(--v2-alpha-light-10);
   }
 
   select {

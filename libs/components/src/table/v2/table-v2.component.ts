@@ -954,7 +954,7 @@ export class BitTableV2Component<T = unknown, S extends string = never, F = Reco
           "tw-border-border-base",
           "tw-rounded-xl",
           "tw-overflow-clip",
-          "tw-shadow-[0px_1px_0.5px_0.05px_rgba(29,41,61,0.02)]",
+          "tw-shadow-elevation-raised",
         ]),
     ...(this.isFill() ? ["tw-flex", "tw-min-h-0", "tw-flex-1", "tw-flex-col"] : []),
   ]);

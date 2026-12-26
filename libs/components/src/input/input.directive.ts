@@ -8,7 +8,7 @@ export function inputBorderClasses(error: boolean) {
   return [
     "tw-border",
     "!tw-border-solid",
-    error ? "tw-border-danger-600" : "tw-border-secondary-500",
+    error ? "tw-border-danger-600" : "tw-border-border-base",
     "focus:tw-outline-none",
   ];
 }
@@ -51,7 +51,7 @@ export class BitInputDirective implements AfterViewInit {
       "[&:is(textarea)]:tw-min-h-[30px]",
       ...(isReadonlyTextarea ? [] : ["tw-max-h-[50vh]", "tw-overflow-y-auto"]),
       "[&:is(textarea)]:tw-resize-none",
-      "tw-px-1",
+      "tw-px-0",
       "tw-placeholder-fg-body-subtle",
       "tw-border-none",
       "focus:tw-outline-none",
@@ -99,9 +99,10 @@ export class BitInputDirective implements AfterViewInit {
   }
 
   protected readonly standaloneInputClasses = computed(() => [
-    "tw-px-3",
-    "tw-py-2",
-    "tw-rounded-lg",
+    "tw-px-2",
+    "tw-py-1.5",
+    "tw-rounded-md",
+    "tw-shadow-elevation-input",
     this.formFieldControl.hasError()
       ? "hover:tw-border-border-danger"
       : "hover:tw-border-border-brand",

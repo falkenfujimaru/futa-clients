@@ -56,11 +56,11 @@ const sizeClasses: Record<AvatarSize, string[]> = {
  * dark mode.
  */
 export const defaultAvatarColors: Record<AvatarColor, string> = {
-  teal: "#007c95",
-  coral: "#c71800",
-  brand: "#175ddc",
-  green: "#008236",
-  purple: "#8200db",
+  teal: "#0096b8",
+  coral: "#ee7330",
+  brand: "#e60036",
+  green: "#2eaf5a",
+  purple: "#623be2",
 };
 
 /**
@@ -69,11 +69,11 @@ export const defaultAvatarColors: Record<AvatarColor, string> = {
  * dark mode.
  */
 export const defaultAvatarHoverColors: Record<AvatarColor, string> = {
-  teal: "#006278",
-  coral: "#a81400",
-  brand: "#0d43af",
-  green: "#016630",
-  purple: "#6e11b0",
+  teal: "#007d9b",
+  coral: "#d16427",
+  brand: "#cc0030",
+  green: "#198b43",
+  purple: "#5230c2",
 };
 
 // Typeguard to check if a given color is an AvatarColor
